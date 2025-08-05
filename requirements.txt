@@ -1,0 +1,18 @@
+# Fish Feeder GUI Requirements
+
+# For Windows development (simulates Raspberry Pi GPIO)
+fake-rpi>=0.7.1
+
+# For actual Raspberry Pi deployment (uncomment when deploying to Pi)
+# RPi.GPIO>=0.7.1
+# adafruit-circuitpython-hcsr04>=0.4.0
+# adafruit-blinka>=8.0.0
+
+# Standard library packages (usually included with Python)
+# tkinter - GUI framework (included with Python)
+# threading - for background tasks (included with Python)
+# datetime - for scheduling (included with Python)
+# json - for web API (included with Python)
+# socket - for networking (included with Python)
+# http.server - for web interface (included with Python)
+# urllib.parse - for URL handling (included with Python)
